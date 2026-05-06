@@ -1,0 +1,31 @@
+ 
+.arrow-btn {
+  
+  
+    display: inline-block;
+    padding: 10px 20px;
+    // background-color: #4CAF50; /* Green background */
+    background-color: #c3e6cb;
+    color: black;
+    font-size: 16px;
+    // font-weight: bold;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease;
+     
+  }
+  
+  /* The arrow on the right side */
+  .arrow-btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -20px;
+    transform: translateY(-50%);
+    border-left: 10px solid #c3e6cb;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    transition: border-left-color 0.3s ease;
+  }
+  
